@@ -40,6 +40,8 @@ test:
   requires:
     - pip
     - python {{ python_min }}
+    # napari no longer installs a Qt binding, the widget import needs one
+    - pyqt6
 
 about:
   home: https://github.com/glichtner/napari-pystackreg
